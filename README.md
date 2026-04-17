@@ -1,1 +1,3 @@
-yeahhhhhhhhhhhh boi
+- Big HomeWork using php, javascript, html, css, first time using php on this kind of project
+- to be honest: this not as good as i expected, could be better
+- imma take this as a lesson for future projects
